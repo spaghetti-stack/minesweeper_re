@@ -143,8 +143,8 @@ fn run_monitor(
 
     loop {
         let flag_counter =
-            read_process_memory_value::<u8>(&process_handle, base_address + FLAG_COUNTER_OFFSET)?;
-        let board = read_board(&process_handle, base_address)?;
+            read_process_memory_value::<u8>(process_handle, base_address + FLAG_COUNTER_OFFSET)?;
+        let board = read_board(process_handle, base_address)?;
         if patch_timer && previous_board.as_ref() != Some(&board) {
             reset_timer(process_handle, base_address)?;
             previous_board = Some(board.clone());
