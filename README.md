@@ -1,5 +1,7 @@
 # Minesweeper RE
 
+![Demo](./example.gif)
+
 External Rust monitor/patcher for classic `winmine.exe`, built as a reverse-engineering exercise.
 
 ## Target
@@ -40,3 +42,4 @@ Stop with `q` or `Ctrl+C`.
 ## Notes
 
 This is intentionally target-specific. Offsets and byte meanings are documented in [discoveries.md](discoveries.md).
+It is an external Rust monitor/patcher for classic `winmine.exe`, built as a reverse-engineering exercise.
