@@ -1,8 +1,8 @@
 # Minesweeper RE
 
-![Demo](./example.gif)
+### External Rust monitor/patcher for classic `winmine.exe`, built as a reverse-engineering exercise.
 
-External Rust monitor/patcher for classic `winmine.exe`, built as a reverse-engineering exercise.
+![Demo](./example.gif)
 
 ## What It Does
 
